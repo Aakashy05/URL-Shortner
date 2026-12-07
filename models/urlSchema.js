@@ -14,16 +14,16 @@ const urlSchema= new mongoose.Schema({
 
     clickimpression: {
         type: Number,
-        required: false,
+        default: 0,
     },
 
-    visitHostory: [{ 
-        timestamp: { 
+    visitHistory: [{
+        timestamp: {
             type: Number,
     }}],
 
 },
-    {timestamp: true}
+    {timestamps: true}
 );
 
 const URL= mongoose.model('url', urlSchema);

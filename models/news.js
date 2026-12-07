@@ -21,7 +21,7 @@ const newsschema= mongoose.Schema({
         type: false
     }
 },
-    {timestamp: true}
+    {timestamps: true}
 );
 
 const news= mongoose.model('newsSchema', newsschema);
